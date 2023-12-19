@@ -1,3 +1,3 @@
 Welcome to the Snake wiki!
 
-#1
+#1 #2
